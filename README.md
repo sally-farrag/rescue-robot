@@ -5,6 +5,10 @@ around obstacles, and when its sensors suggest a trapped person it stops,
 sounds a locator buzzer and sends an SMS with its GPS position to a rescue
 number.
 
+**What it does not handle:** stairs, uneven ground or anything outside the forward
+ultrasonic cone, and a victim who is still and silent, because every sensor it carries needs
+movement, vibration or smoke to fire.
+
 **This is firmware for physical hardware.** It compiles cleanly, but it has
 not been run on a robot, and no field trial has been done. Everything below
 about behaviour describes what the code does, not what has been observed.
