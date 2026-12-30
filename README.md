@@ -95,9 +95,6 @@ See [WIRING.md](WIRING.md) for the full pin table and power notes. In short:
   of the sky for a first fix.
 * **Navigation is reactive, not planned.** It has no map, no SLAM and no
   return-to-base behaviour; it turns right when something is in the way.
-* **Not the original submission.** This firmware is a reconstruction written
-  for this repository from the project description. The original project's
-  code is not published here.
 
 ## Layout
 
